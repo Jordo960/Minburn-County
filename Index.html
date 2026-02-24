@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>County of Minburn — 2025 Year in Review</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #2c3e5c;
+    --gold: #c9a227;
+    --gold-light: #f0d078;
+    --slate: #4a5568;
+    --cream: #faf8f3;
+    --white: #ffffff;
+    --light-gray: #f0f0f0;
+    --text-dark: #1a2535;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Source Sans 3', sans-serif;
+    color: var(--text-dark);
+    background: #e8e5de;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  /* PAGE WRAPPER */
+  .page {
+    width: 816px;
+    margin: 0 auto 40px;
+    background: white;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.15);
+    page-break-after: always;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* =========== PAGE 1 COVER =========== */
+  .page-1 {
+    height: 1056px;
+    background: var(--navy);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .cover-top {
+    background: linear-gradient(135deg, #1a2535 0%, #2c3e5c 50%, #3a5278 100%);
+    padding: 44px 62px 36px;
+    position: relative;
+    flex: 1;
+  }
+
+  .cover-top::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light), var(--gold));
+  }
+
+  /* Wheat pattern decoration */
+  .wheat-decor {
+    position: absolute;
+    right: 50px;
+    top: 60px;
+    opacity: 0.06;
+    font-size: 300px;
+    color: var(--gold);
+    line-height: 1;
+    font-family: serif;
+  }
+
+  .logo-area {
+    margin-bottom: 60px;
+  }
+
+  .logo-img {
+    height: 80px;
+    width: auto;
+    mix-blend-mode: screen;
+  }
+
+  .cover-year {
+    font-family: 'Playfair Display', serif;
+    font-size: 110px;
+    font-weight: 700;
+    color: var(--gold);
+    line-height: 0.9;
+    letter-spacing: -3px;
+    margin-bottom: 8px;
+  }
+
+  .cover-title {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 28px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.9);
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .cover-subtitle {
+    font-size: 16px;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 300;
+  }
+
+  .cover-tagline {
+    margin-top: 50px;
+    font-style: italic;
+    color: rgba(255,255,255,0.6);
+    font-size: 16px;
+    border-left: 3px solid var(--gold);
+    padding-left: 16px;
+  }
+
+  /* KPI STRIP */
+  .kpi-strip {
+    background: var(--gold);
+    padding: 26px 62px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+
+  .kpi-item {
+    text-align: center;
+    position: relative;
+  }
+
+  .kpi-item:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    right: 0; top: 10%; bottom: 10%;
+    width: 1px;
+    background: rgba(44,62,92,0.3);
+  }
+
+  .kpi-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1;
+    display: block;
+  }
+
+  .kpi-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--navy);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 4px;
+    display: block;
+    opacity: 0.8;
+  }
+
+  /* LEADERSHIP MESSAGE ON PAGE 1 */
+  .message-section {
+    background: var(--cream);
+    padding: 40px 62px;
+  }
+
+  .section-eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: var(--navy);
+    margin-bottom: 16px;
+    line-height: 1.3;
+  }
+
+  .message-body {
+    color: var(--slate);
+    line-height: 1.75;
+    font-size: 15px;
+    margin-bottom: 16px;
+  }
+
+  .message-sig {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-style: italic;
+    font-size: 15px;
+  }
+
+  /* =========== INNER PAGES =========== */
+  .page-inner {
+    height: 1056px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* PAGE HEADER BAND */
+  .page-header {
+    background: var(--navy);
+    padding: 18px 62px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .page-header-logo {
+    height: 38px;
+    mix-blend-mode: screen;
+  }
+
+  .page-header-title {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--gold);
+  }
+
+  .page-content {
+    padding: 36px 62px;
+    flex: 1;
+  }
+
+  /* SECTION BLOCKS */
+  .content-section {
+    margin-bottom: 36px;
+  }
+
+  .content-section:last-child { margin-bottom: 0; }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--gold);
+  }
+
+  .section-icon {
+    width: 36px;
+    height: 36px;
+    background: var(--navy);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+
+  .section-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: var(--navy);
+    font-weight: 600;
+  }
+
+  /* TWO COLUMN LAYOUT */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .three-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+  }
+
+  /* STAT CARDS */
+  .stat-card {
+    background: var(--navy);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    color: white;
+  }
+
+  .stat-card.gold {
+    background: linear-gradient(135deg, var(--gold), #b8891c);
+    color: var(--navy);
+  }
+
+  .stat-card .num {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1;
+    display: block;
+  }
+
+  .stat-card .unit {
+    font-size: 13px;
+    font-weight: 600;
+    opacity: 0.8;
+    display: block;
+    margin-top: 2px;
+  }
+
+  .stat-card .label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 8px;
+    opacity: 0.85;
+    display: block;
+  }
+
+  /* DATA TABLE */
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    margin: 12px 0;
+  }
+
+  .data-table thead tr {
+    background: var(--navy);
+    color: white;
+  }
+
+  .data-table thead th {
+    padding: 10px 14px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .data-table tbody tr:nth-child(even) {
+    background: #f5f4f0;
+  }
+
+  .data-table tbody tr.total-row {
+    background: var(--gold) !important;
+    font-weight: 700;
+    color: var(--navy);
+  }
+
+  .data-table tbody td {
+    padding: 9px 14px;
+    border-bottom: 1px solid #e0ddd4;
+  }
+
+  /* INFO BOXES */
+  .info-box {
+    background: var(--cream);
+    border-left: 4px solid var(--gold);
+    border-radius: 0 8px 8px 0;
+    padding: 16px 20px;
+    margin: 12px 0;
+  }
+
+  .info-box.navy {
+    background: var(--navy);
+    border-color: var(--gold);
+    color: white;
+  }
+
+  .info-box .box-title {
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--gold);
+    margin-bottom: 6px;
+  }
+
+  .info-box.navy .box-title { color: var(--gold-light); }
+
+  /* BULLET LIST */
+  .styled-list {
+    list-style: none;
+    margin: 8px 0;
+  }
+
+  .styled-list li {
+    padding: 5px 0 5px 20px;
+    position: relative;
+    font-size: 14px;
+    color: var(--slate);
+    border-bottom: 1px solid #eee;
+  }
+
+  .styled-list li:last-child { border-bottom: none; }
+
+  .styled-list li::before {
+    content: '▸';
+    color: var(--gold);
+    position: absolute;
+    left: 0;
+    font-size: 12px;
+  }
+
+  /* RECYCLING VISUAL */
+  .recycle-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 12px 0;
+  }
+
+  .recycle-item {
+    background: var(--cream);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px 10px;
+    text-align: center;
+  }
+
+  .recycle-icon { font-size: 22px; }
+  .recycle-amount { font-weight: 700; font-size: 16px; color: var(--navy); display: block; }
+  .recycle-name { font-size: 11px; color: var(--slate); text-transform: uppercase; letter-spacing: 0.5px; }
+
+  /* SEASONAL BAR CHART */
+  .bar-chart {
+    margin: 12px 0;
+  }
+
+  .bar-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+  }
+
+  .bar-label {
+    width: 120px;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: right;
+    color: var(--slate);
+    flex-shrink: 0;
+  }
+
+  .bar-track {
+    flex: 1;
+    background: #eee;
+    border-radius: 4px;
+    height: 24px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .bar-fill {
+    height: 100%;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    font-size: 11px;
+    font-weight: 700;
+    color: white;
+  }
+
+  .bar-fill.summer { background: linear-gradient(90deg, #4a8c6f, #5cad8a); }
+  .bar-fill.winter { background: linear-gradient(90deg, var(--navy), #3a5278); }
+  .bar-fill.gold-bar { background: linear-gradient(90deg, var(--gold), #b8891c); color: var(--navy); }
+
+  /* PERMIT DONUT VISUAL */
+  .donut-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .donut-visual {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: conic-gradient(
+      var(--navy) 0deg 349deg,
+      var(--gold) 349deg 358deg,
+      #c0c0c0 358deg 360deg
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    position: relative;
+  }
+
+  .donut-inner {
+    width: 70px;
+    height: 70px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    text-align: center;
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1.2;
+  }
+
+  .donut-legend { font-size: 12px; }
+  .legend-dot {
+    display: inline-block;
+    width: 10px; height: 10px;
+    border-radius: 2px;
+    margin-right: 6px;
+    vertical-align: middle;
+  }
+  .legend-item { display: flex; align-items: center; margin-bottom: 5px; color: var(--slate); }
+
+  /* COMMUNITY INVESTMENT TABLE */
+  .invest-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 13px;
+  }
+
+  .invest-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 16px;
+    border-bottom: 1px solid #eee;
+  }
+
+  .invest-row:last-child { border-bottom: none; }
+  .invest-row:nth-child(even) { background: #f9f8f5; }
+  .invest-row.total { background: var(--navy); color: white; font-weight: 700; }
+  .invest-row.total .amount { color: var(--gold); }
+  .invest-org { color: var(--text-dark); }
+  .invest-amount { font-weight: 700; color: var(--navy); }
+
+  /* FOOTER */
+  .page-footer {
+    background: var(--navy);
+    padding: 14px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .footer-text {
+    font-size: 11px;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 1px;
+  }
+
+  .footer-contact {
+    font-size: 11px;
+    color: var(--gold);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+
+  /* CALLOUT BADGES */
+  .badge {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 3px 10px;
+    border-radius: 3px;
+    margin-bottom: 8px;
+  }
+
+  .highlight-box {
+    background: linear-gradient(135deg, var(--navy), #3a5278);
+    color: white;
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin: 14px 0;
+  }
+
+  .highlight-box h4 {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+
+  .highlight-box p { font-size: 13px; line-height: 1.6; opacity: 0.9; }
+
+  .divider {
+    height: 2px;
+    background: linear-gradient(90deg, var(--gold), transparent);
+    margin: 24px 0;
+  }
+
+  /* Beaver stats */
+  .beaver-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 10px 0;
+  }
+
+  .beaver-stat {
+    text-align: center;
+    background: var(--cream);
+    border-radius: 8px;
+    padding: 12px 8px;
+    border: 1px solid #ddd;
+  }
+
+  .beaver-stat .b-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: var(--navy);
+    font-weight: 700;
+    display: block;
+    line-height: 1;
+  }
+
+  .beaver-stat .b-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--slate);
+    margin-top: 4px;
+    display: block;
+  }
+
+  @media print {
+    body { background: white; }
+    .page { margin: 0; box-shadow: none; }
+  }
+
+  /* =========== PRINT / LETTER SIZE =========== */
+  @page {
+    size: 8.5in 11in;
+    margin: 0;
+  }
+
+  @media print {
+    * {
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    html, body {
+      width: 816px;
+      margin: 0;
+      padding: 0;
+      background: white !important;
+    }
+    .page {
+      width: 816px;
+      height: 1056px;
+      margin: 0 !important;
+      box-shadow: none !important;
+      page-break-after: always;
+      page-break-inside: avoid;
+      overflow: hidden;
+    }
+    .page:last-child {
+      page-break-after: avoid;
+    }
+  }
+</style>
+</head>
+<body>
+
+
+<!-- ============================================================ -->
+<!-- PAGE 1: COVER + LEADERSHIP MESSAGE -->
+<!-- ============================================================ -->
+<div class="page page-1">
+
+  <div class="cover-top">
+    <div class="logo-area">
+      <img class="logo-img" src="https://minburncounty.ab.ca/repository/designs/templates/GO_minburn-ab_2025_resp/images/minburn-logo.png" alt="County of Minburn">
+    </div>
+
+    <div class="cover-year">2025</div>
+    <div class="cover-title">Year in Review</div>
+    <div class="cover-subtitle">County of Minburn No. 27</div>
+    <div class="cover-tagline">Friendly communities, beautiful scenery &amp; miles of peaceful county roads</div>
+
+  </div>
+
+  <!-- KPI STRIP -->
+  <div class="kpi-strip">
+    <div class="kpi-item">
+      <span class="kpi-number">177,543</span>
+      <span class="kpi-label">km Roadway Maintained</span>
+    </div>
+    <div class="kpi-item">
+      <span class="kpi-number">55</span>
+      <span class="kpi-label">Development Permits</span>
+    </div>
+    <div class="kpi-item">
+      <span class="kpi-number">$25K+</span>
+      <span class="kpi-label">Community Investment</span>
+    </div>
+    <div class="kpi-item">
+      <span class="kpi-number">40,850</span>
+      <span class="kpi-label">Website Page Views</span>
+    </div>
+  </div>
+
+  <!-- LEADERSHIP MESSAGE -->
+  <div class="message-section">
+    <div class="section-eyebrow">Message from County Leadership</div>
+    <div class="section-title">A Year of Service, Investment & Community</div>
+    <p class="message-body">
+      In 2025, County of Minburn remained dedicated to our core mission: protecting critical infrastructure, delivering essential services safely, and fostering an environment where small businesses and families can thrive. This year was defined by a balance of reactive maintenance and long-term asset protection — ensuring the continued safety and reliability of our transportation networks, utilities, and community spaces.
+    </p>
+    <p class="message-body">
+      We are proud of what our team accomplished this year, from major road upgrades and bridge repairs to the launch of our new Community Investment Program. We look forward to continuing to serve the residents of Minburn County in 2026.
+    </p>
+    <div class="message-sig">— County of Minburn Council &amp; Administration</div>
+  </div>
+
+  <div class="page-footer">
+    <span class="footer-text">COUNTY OF MINBURN NO. 27 — 2025 YEAR IN REVIEW</span>
+    <span class="footer-contact">www.minburncounty.ab.ca &nbsp;|&nbsp; 780-632-2082</span>
+  </div>
+</div>
+
+
+<!-- ============================================================ -->
+<!-- PAGE 2: OPERATIONS & INFRASTRUCTURE -->
+<!-- ============================================================ -->
+<div class="page page-inner">
+
+  <div class="page-header">
+    <img class="page-header-logo" src="https://minburncounty.ab.ca/repository/designs/templates/GO_minburn-ab_2025_resp/images/minburn-logo.png" alt="County of Minburn">
+    <span class="page-header-title">Operations &amp; Infrastructure</span>
+  </div>
+
+  <div class="page-content">
+
+    <!-- ROADS -->
+    <div class="content-section">
+      <div class="section-header">
+        <div class="section-icon">🛣️</div>
+        <div class="section-heading">Keeping the County Moving</div>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <p style="font-size:13.5px; color:var(--slate); margin-bottom:14px;">
+            Road maintenance is our largest operational demand, with crews working year-round through all weather conditions to keep residents safe and connected.
+          </p>
+
+          <div class="bar-chart">
+            <div class="bar-row">
+              <span class="bar-label">Summer<br><small style="font-weight:300">Apr–Oct</small></span>
+              <div class="bar-track">
+                <div class="bar-fill summer" style="width:83%">80,791 km &nbsp;|&nbsp; 7,184 hrs</div>
+              </div>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">Winter<br><small style="font-weight:300">Jan–Mar, Nov–Dec</small></span>
+              <div class="bar-track">
+                <div class="bar-fill winter" style="width:100%">96,752 km &nbsp;|&nbsp; 6,111 hrs</div>
+              </div>
+            </div>
+            <div style="font-size:11px; color:var(--slate); margin-top:6px; padding-left:132px; font-style:italic;">
+              Total: 177,543 km maintained &nbsp;|&nbsp; 13,295 machine hours
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="info-box">
+            <div class="box-title">Gravel &amp; Dust Control</div>
+            <ul class="styled-list">
+              <li><strong>94,099</strong> tonnes of gravel placed on <strong>442 miles</strong> of road</li>
+              <li><strong>587,890 litres</strong> of calcium applied for dust control</li>
+              <li><strong>1,187 tonnes</strong> of patch gravel for maintenance</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Capital Construction -->
+      <div class="badge">Capital Road Construction — $1.12 Million Invested</div>
+      <div class="three-col" style="margin-top: 8px;">
+        <div class="stat-card">
+          <span class="num">4,140</span>
+          <span class="unit">metres</span>
+          <span class="label">Road Upgraded</span>
+        </div>
+        <div class="stat-card gold">
+          <span class="num">3,114</span>
+          <span class="unit">hours</span>
+          <span class="label">Machine Hours</span>
+        </div>
+        <div class="stat-card">
+          <span class="num">5,953</span>
+          <span class="unit">hours</span>
+          <span class="label">Man Hours</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- BRIDGES & FLEET -->
+    <div class="two-col">
+      <div class="content-section">
+        <div class="section-header" style="margin-bottom:12px;">
+          <div class="section-icon">🌉</div>
+          <div class="section-heading" style="font-size:18px;">Bridges &amp; Culverts</div>
+        </div>
+        <ul class="styled-list">
+          <li><strong>4</strong> major bridge culverts replaced</li>
+          <li><strong>3</strong> bridge maintenance projects (timber caps, pile driving, concrete)</li>
+          <li><strong>14</strong> culverts installed; <strong>94</strong> GPS-located</li>
+          <li><strong>530 feet</strong> of sidewalk replaced in Ranfurly</li>
+          <li>Fire truck access pad built at Minburn backup water well</li>
+        </ul>
+      </div>
+
+      <div class="content-section">
+        <div class="section-header" style="margin-bottom:12px;">
+          <div class="section-icon">🚛</div>
+          <div class="section-heading" style="font-size:18px;">Fleet Investments</div>
+        </div>
+        <ul class="styled-list">
+          <li>2 new fleet trucks purchased (F-150 + F-250)</li>
+          <li>2 CAT 160 graders ordered — delivery Jan. 2026</li>
+          <li>CAT 627G scraper (Unit 518) refurbishment completed</li>
+          <li>Diesel used: 449,635 L &nbsp;|&nbsp; Gas: 149,157 L</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- UTILITIES & WASTE -->
+    <div class="two-col">
+      <div class="content-section">
+        <div class="section-header" style="margin-bottom:12px;">
+          <div class="section-icon">💧</div>
+          <div class="section-heading" style="font-size:18px;">Utilities</div>
+        </div>
+        <ul class="styled-list">
+          <li><strong>16,811 m³</strong> of bulk water sold to residents</li>
+          <li>Lavoy pump runs &amp; headers upgraded to stainless steel</li>
+          <li>Lavoy Asset Management Assessment completed</li>
+          <li>Lavoy Lagoon Assessment completed — 19% volume occupied by sludge</li>
+          <li>County of Two Hills now operates Minburn water system (eff. Jan. 1, 2026)</li>
+        </ul>
+      </div>
+
+      <div class="content-section">
+        <div class="section-header" style="margin-bottom:12px;">
+          <div class="section-icon">♻️</div>
+          <div class="section-heading" style="font-size:18px;">Recycling Program</div>
+        </div>
+        <div class="recycle-grid">
+          <div class="recycle-item">
+            <div class="recycle-icon">🔩</div>
+            <span class="recycle-amount">52.3 t</span>
+            <span class="recycle-name">Scrap Metal</span>
+          </div>
+          <div class="recycle-item">
+            <div class="recycle-icon">🚗</div>
+            <span class="recycle-amount">20 t</span>
+            <span class="recycle-name">Tires</span>
+          </div>
+          <div class="recycle-item">
+            <div class="recycle-icon">📱</div>
+            <span class="recycle-amount">5.7 t</span>
+            <span class="recycle-name">Electronics</span>
+          </div>
+          <div class="recycle-item">
+            <div class="recycle-icon">🎨</div>
+            <span class="recycle-amount">2,182 kg</span>
+            <span class="recycle-name">Paint Cans</span>
+          </div>
+          <div class="recycle-item" style="grid-column: span 2;">
+            <div class="recycle-icon">💨</div>
+            <span class="recycle-amount">164 units</span>
+            <span class="recycle-name">Aerosol Cans</span>
+          </div>
+        </div>
+        <div style="font-size:12px; color:var(--slate); font-style:italic;">Total solid waste managed: 834 tonnes</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="page-footer">
+    <span class="footer-text">COUNTY OF MINBURN NO. 27 — 2025 YEAR IN REVIEW — PAGE 2</span>
+    <span class="footer-contact">www.minburncounty.ab.ca</span>
+  </div>
+</div>
+
+
+<!-- ============================================================ -->
+<!-- PAGE 3: PLANNING & AGRICULTURAL SERVICES -->
+<!-- ============================================================ -->
+<div class="page page-inner">
+
+  <div class="page-header">
+    <img class="page-header-logo" src="https://minburncounty.ab.ca/repository/designs/templates/GO_minburn-ab_2025_resp/images/minburn-logo.png" alt="County of Minburn">
+    <span class="page-header-title">Planning, Development &amp; Agricultural Services</span>
+  </div>
+
+  <div class="page-content">
+
+    <!-- PLANNING -->
+    <div class="content-section">
+      <div class="section-header">
+        <div class="section-icon">📋</div>
+        <div class="section-heading">Planning &amp; Development</div>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <p style="font-size:13.5px; color:var(--slate); margin-bottom:14px;">
+            Development activity remained strong in 2025, with the County maintaining its commitment to fast, efficient service for residents and businesses.
+          </p>
+
+          <!-- Permits table -->
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Permit Type</th>
+                <th>2025</th>
+                <th>2024</th>
+                <th>2023</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Dwellings</td><td>23</td><td>17</td><td>17</td></tr>
+              <tr><td>Accessory Buildings</td><td>26</td><td>28</td><td>20</td></tr>
+              <tr><td>Commercial</td><td>4</td><td>4</td><td>2</td></tr>
+              <tr><td>Institutional</td><td>2</td><td>2</td><td>2</td></tr>
+              <tr class="total-row"><td><strong>Total Permits</strong></td><td><strong>55</strong></td><td><strong>51</strong></td><td><strong>41</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div>
+          <div style="text-align:center; margin-bottom:14px;">
+            <div class="badge">Permit Values 2025</div>
+          </div>
+          <div class="donut-wrapper" style="flex-direction: column; align-items:center; gap:16px;">
+            <div class="donut-visual">
+              <div class="donut-inner">
+                <div style="font-size:14px; font-weight:700;">$9.47M</div>
+                <div style="font-size:9px; text-transform:uppercase;">Total Value</div>
+              </div>
+            </div>
+            <div class="donut-legend" style="width:100%;">
+              <div class="legend-item"><span class="legend-dot" style="background:var(--navy)"></span> Residential: $9.18M (97%)</div>
+              <div class="legend-item"><span class="legend-dot" style="background:var(--gold)"></span> Commercial: $250,200 (2.6%)</div>
+              <div class="legend-item"><span class="legend-dot" style="background:#aaa"></span> Institutional: $34,500 (0.4%)</div>
+            </div>
+          </div>
+
+          <div class="highlight-box" style="margin-top:12px; padding:16px;">
+            <h4>⚡ Decision Speed</h4>
+            <p>Average of just <strong style="font-size:20px; color:var(--gold)">2.3 days</strong> to render a decision on completed development applications.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Notable Planning Achievements -->
+      <div class="info-box" style="margin-top:12px;">
+        <div class="box-title">📌 Notable Planning Achievements in 2025</div>
+        <div class="two-col" style="gap:12px; margin-top: 6px;">
+          <ul class="styled-list">
+            <li>14 subdivision applications received (increase from prior year)</li>
+            <li>New businesses welcomed: <strong>Garon Apiaries</strong> &amp; <strong>Lavoy General Store</strong> (opening 2026)</li>
+            <li><strong>Mama K's Homemade Salsa</strong> approved near Innisfree</li>
+          </ul>
+          <ul class="styled-list">
+            <li>Cemetery Survey/GIS completed for all 4 County cemeteries</li>
+            <li>Road crossings transitioned to automated system via RoaData</li>
+            <li>$130,000 secured in economic development funding (SCOP + CECI)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- AGRICULTURAL SERVICES -->
+    <div class="content-section">
+      <div class="section-header">
+        <div class="section-icon">🌾</div>
+        <div class="section-heading">Agricultural Services</div>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <div class="badge">Roadside Operations</div>
+          <div class="three-col" style="margin:10px 0;">
+            <div class="stat-card">
+              <span class="num">32,250</span>
+              <span class="unit">metres</span>
+              <span class="label">Brushing Completed</span>
+            </div>
+            <div class="stat-card gold">
+              <span class="num">1,414</span>
+              <span class="unit">miles</span>
+              <span class="label">Roadside Mowing</span>
+            </div>
+            <div class="stat-card">
+              <span class="num">334</span>
+              <span class="unit">miles</span>
+              <span class="label">Roadside Spraying</span>
+            </div>
+          </div>
+          <p style="font-size:12px; color:var(--slate); font-style:italic;">Spraying covered 25.34% of County right-of-ways, supporting road safety &amp; vegetation management.</p>
+        </div>
+
+        <div>
+          <div class="badge">🦫 Beaver Management — Flood Risk Reduction</div>
+          <div class="beaver-grid">
+            <div class="beaver-stat">
+              <span class="b-num">62</span>
+              <span class="b-label">Beavers Collected</span>
+            </div>
+            <div class="beaver-stat">
+              <span class="b-num">42</span>
+              <span class="b-label">Dams Cleared</span>
+            </div>
+            <div class="beaver-stat">
+              <span class="b-num">145</span>
+              <span class="b-label">Culverts Cleaned</span>
+            </div>
+            <div class="beaver-stat">
+              <span class="b-num">15</span>
+              <span class="b-label">Bridges Cleaned</span>
+            </div>
+          </div>
+          <div style="font-size:12px; color:var(--slate); margin-top:8px; font-style:italic;">
+            Residents collected $1,240 through the Beaver Harvest Incentive Program. 6 dams blasted; 14 culverts installed.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- DIGITAL MODERNIZATION -->
+    <div class="content-section">
+      <div class="section-header">
+        <div class="section-icon">🌐</div>
+        <div class="section-heading">Digital Modernization</div>
+      </div>
+      <div class="three-col">
+        <div class="stat-card gold">
+          <span class="num">40,850</span>
+          <span class="label">Website Page Views<br><small>(since July launch)</small></span>
+        </div>
+        <div class="stat-card">
+          <span class="num">14,000</span>
+          <span class="label">Unique Visitors</span>
+        </div>
+        <div class="stat-card">
+          <span class="num">634,809</span>
+          <span class="label">Facebook Views<br><small>+51.9% new followers</small></span>
+        </div>
+      </div>
+      <div style="margin-top:10px; font-size:13px; color:var(--slate);">
+        ✅ New County website launched reflecting updated branding &nbsp;|&nbsp; ✅ 360-degree video of all County roads completed &amp; linked to GIS system
+      </div>
+    </div>
+
+  </div>
+
+  <div class="page-footer">
+    <span class="footer-text">COUNTY OF MINBURN NO. 27 — 2025 YEAR IN REVIEW — PAGE 3</span>
+    <span class="footer-contact">www.minburncounty.ab.ca</span>
+  </div>
+</div>
+
+
+<!-- ============================================================ -->
+<!-- PAGE 4: PROTECTIVE SERVICES & COMMUNITY INVESTMENT -->
+<!-- ============================================================ -->
+<div class="page page-inner">
+
+  <div class="page-header">
+    <img class="page-header-logo" src="https://minburncounty.ab.ca/repository/designs/templates/GO_minburn-ab_2025_resp/images/minburn-logo.png" alt="County of Minburn">
+    <span class="page-header-title">Protective Services &amp; Community Investment</span>
+  </div>
+
+  <div class="page-content">
+
+    <!-- FIRE & EMERGENCY -->
+    <div class="content-section">
+      <div class="section-header">
+        <div class="section-icon">🚒</div>
+        <div class="section-heading">Protective Services</div>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <p style="font-size:13.5px; color:var(--slate); margin-bottom:14px;">
+            The Minburn County Fire Department (MCFD) and contracted Vegreville Fire Department work together to protect all County residents and their property year-round.
+          </p>
+
+          <div class="three-col" style="margin-bottom:14px;">
+            <div class="stat-card">
+              <span class="num">30</span>
+              <span class="label">Firefighters<br>(2 stations)</span>
+            </div>
+            <div class="stat-card gold">
+              <span class="num">162</span>
+              <span class="label">Emergency Calls (MCFD area)</span>
+            </div>
+            <div class="stat-card">
+              <span class="num">16:18</span>
+              <span class="label">Avg Total Response Time</span>
+            </div>
+          </div>
+
+          <!-- Call type breakdown -->
+          <div class="badge">MCFD Emergency Call Breakdown (2025)</div>
+          <div class="bar-chart" style="margin-top:10px;">
+            <div class="bar-row">
+              <span class="bar-label" style="font-size:11px;">Medical Assists</span>
+              <div class="bar-track">
+                <div class="bar-fill summer" style="width:38%">61</div>
+              </div>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label" style="font-size:11px;">Structure Fires</span>
+              <div class="bar-track">
+                <div class="bar-fill winter" style="width:19%">31</div>
+              </div>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label" style="font-size:11px;">MVC</span>
+              <div class="bar-track">
+                <div class="bar-fill gold-bar" style="width:17%">27</div>
+              </div>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label" style="font-size:11px;">Grass Fires</span>
+              <div class="bar-track">
+                <div class="bar-fill winter" style="width:15%; background: #6a8ca8;">24</div>
+              </div>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label" style="font-size:11px;">Alarms</span>
+              <div class="bar-track">
+                <div class="bar-fill winter" style="width:12%; background:#888;">19</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vegreville stats -->
+          <div class="badge" style="margin-top:14px;">Vegreville Fire — Calls in Minburn County (2025)</div>
+          <div class="three-col" style="margin-top:8px;">
+            <div class="stat-card" style="padding:12px;">
+              <span class="num" style="font-size:22px;">59</span>
+              <span class="label">Total Calls</span>
+            </div>
+            <div class="stat-card" style="padding:12px;">
+              <span class="num" style="font-size:22px;">12</span>
+              <span class="label">Fires</span>
+            </div>
+            <div class="stat-card gold" style="padding:12px;">
+              <span class="num" style="font-size:22px;">$81,632</span>
+              <span class="label">Cost for VFD</span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="highlight-box">
+            <h4>🔥 Fire Permits Required Year-Round</h4>
+            <p>All residents must hold a valid fire permit before burning. Apply easily online at <strong>www.minburncounty.ab.ca</strong></p>
+          </div>
+
+          <div style="margin-top:16px;">
+            <div class="badge">MCFD Response Times (2025)</div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:8px;">
+              <div class="stat-card" style="padding:12px;">
+                <span class="num" style="font-size:20px;">7:13</span>
+                <span class="label">Avg Chute Time</span>
+              </div>
+              <div class="stat-card" style="padding:12px;">
+                <span class="num" style="font-size:20px;">9:05</span>
+                <span class="label">Avg Travel Time</span>
+              </div>
+            </div>
+            <div class="stat-card" style="margin-top:8px; padding:12px;">
+              <span class="num" style="font-size:20px;">400</span>
+              <span class="label">Burn Permits Issued</span>
+            </div>
+          </div>
+
+          <div class="info-box" style="margin-top:14px;">
+            <div class="box-title">Also This Year</div>
+            <ul class="styled-list">
+              <li>19 bylaw complaints filed; 39 inspections completed</li>
+              <li>Avg file closure time: 93 days</li>
+              <li>Most frequent: unauthorized development &amp; unsightly properties</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- COMMUNITY INVESTMENT -->
+    <div class="content-section">
+      <div class="section-header">
+        <div class="section-icon">💛</div>
+        <div class="section-heading">Community Investment Program — Launched 2025!</div>
+      </div>
+
+      <p style="font-size:13.5px; color:var(--slate); margin-bottom:14px;">
+        The County's new Community Investment Program provided over <strong>$25,000</strong> to local organizations, events, and initiatives that enhance quality of life across the County — in its very first year.
+      </p>
+
+      <div class="two-col">
+        <div>
+          <div class="invest-grid">
+            <div class="invest-row" style="background:#f5f4f0; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:var(--slate);">
+              <span>Organization</span><span>Amount</span>
+            </div>
+            <div class="invest-row"><span class="invest-org">STARS (Air Rescue)</span><span class="invest-amount">$7,000</span></div>
+            <div class="invest-row"><span class="invest-org">Yellowhead Community Support Society</span><span class="invest-amount">$5,000</span></div>
+            <div class="invest-row"><span class="invest-org">Mannville-Minburn-Innisfree FCSS</span><span class="invest-amount">$2,000</span></div>
+            <div class="invest-row"><span class="invest-org">Vegreville Attraction &amp; Retention Committee</span><span class="invest-amount">$2,000</span></div>
+            <div class="invest-row"><span class="invest-org">Vegreville Chamber (Pysanka 50th)</span><span class="invest-amount">$1,000</span></div>
+            <div class="invest-row"><span class="invest-org">Ranfurly &amp; District Ag Society</span><span class="invest-amount">$500</span></div>
+            <div class="invest-row"><span class="invest-org">Town of Vegreville (Family Day)</span><span class="invest-amount">$500</span></div>
+            <div class="invest-row"><span class="invest-org">Vegreville &amp; District FCSS (Volunteer BBQ)</span><span class="invest-amount">$500</span></div>
+            <div class="invest-row"><span class="invest-org">+ Gift baskets &amp; donations to 7+ groups</span><span class="invest-amount">Various</span></div>
+            <div class="invest-row total"><span class="invest-org">TOTAL INVESTED</span><span class="invest-amount amount">$25,825.50</span></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="highlight-box" style="margin-bottom:14px;">
+            <h4>🏕️ Recreation Spotlight</h4>
+            <p>Following a fire that destroyed the original cook shack (built 1975), the <strong>Wapasu Gazebo</strong> was completely rebuilt in 2025 — complete with new picnic tables and bearproof garbage cans. A cherished community space, restored.</p>
+          </div>
+
+          <div class="info-box">
+            <div class="box-title">Community Parades</div>
+            <p style="font-size:13px; color:var(--slate);">Operations staff decorated for <strong>7 community parades</strong> and distributed <strong>$3,075 worth of candy</strong> to residents across the County. Community spirit lives here!</p>
+          </div>
+
+          <div style="margin-top:14px; background:var(--gold); border-radius:10px; padding:16px 20px; text-align:center;">
+            <div style="font-family:'Playfair Display', serif; font-size:15px; color:var(--navy); font-weight:700; margin-bottom:6px;">Stay Connected</div>
+            <div style="font-size:13px; color:var(--navy); line-height:1.8;">
+              🌐 www.minburncounty.ab.ca<br>
+              📞 780-632-2082<br>
+              📘 /CountyofMinburn
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="page-footer" style="background: var(--navy);">
+    <span class="footer-text">© 2025 COUNTY OF MINBURN NO. 27 — FRIENDLY COMMUNITIES, BEAUTIFUL SCENERY &amp; MILES OF PEACEFUL COUNTY ROADS</span>
+    <span class="footer-contact">PAGE 4 OF 4</span>
+  </div>
+</div>
+
+</body>
+</html>
